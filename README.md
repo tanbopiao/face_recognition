@@ -413,3 +413,15 @@ If you run into problems, please read the [Common Errors](https://github.com/age
 * Thanks to [Cookiecutter](https://github.com/audreyr/cookiecutter) and the
   [audreyr/cookiecutter-pypackage](https://github.com/audreyr/cookiecutter-pypackage) project template
   for making Python project packaging way more tolerable.
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-12-01 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：ageitgey/face_recognition（未归档，实质停更：代码自 2021 年未再更新，2026-06 仅合并社区杂项 PR）
+- 许可：MIT（归外，可按许可对外服务）
+- 保存定位：人脸识别「三行代码」普及级库的保存样本：dlib 之上的 HOG/CNN 双模型封装，含命令行工具与示例
+- 保存价值：易用 API 设计与 dlib 封装层的工程参照；人脸识别落地教程生态的代表性样本
+- 利用方案：深读（dlib 封装与模型选型）；考题待提炼（环境依赖失察：dlib 编译门槛）
